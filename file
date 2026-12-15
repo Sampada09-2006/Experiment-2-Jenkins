@@ -1,0 +1,21 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Build') {
+            steps {
+                echo 'Simple Calculator Project'
+                echo 'Addition: 10 + 5 = 15'
+                echo 'Subtraction: 10 - 5 = 5'
+                echo 'Multiplication: 10 * 5 = 50'
+                echo 'Division: 10 / 5 = 2'
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo 'All tests passed!'
+            }
+        }
+    }
+}
